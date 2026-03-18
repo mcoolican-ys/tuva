@@ -59,6 +59,17 @@ models:
         - input_layer
       materialized: table
 
+  - name: clinical_note
+    description: Created using empty table logic.
+    config:
+      schema: |
+        {%- if var('tuva_schema_prefix',None) != None -%}_{{var('tuva_schema_prefix')}}input_layer
+        {% else %}input_layer{%- endif -%}
+      tags:
+        - clinical
+        - input_layer
+      materialized: table
+
   - name: condition
     description: Created using empty table logic.
     config:

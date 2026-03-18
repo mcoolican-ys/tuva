@@ -49,6 +49,7 @@ These variables control which input data types are active. Setting a group-level
 |----------|---------|-------------|
 | `claims_enabled` | `false` | Enable all claims-based marts |
 | `clinical_enabled` | `false` | Enable all clinical-based marts |
+| `clinical_notes_enabled` | `false` | Enable the opt-in clinical note input/core pass-through entity |
 | `tuva_marts_enabled` | `false` | Enable all marts (claims + clinical). Overridden by the more specific variables above. |
 
 ### Individual Mart Enablement
