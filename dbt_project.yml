@@ -60,6 +60,7 @@ vars:
 
     # Enable groups of marts
     # clinical_enabled: true
+    # clinical_notes_enabled: false
     # claims_enabled: true
 
     # Enable specific marts

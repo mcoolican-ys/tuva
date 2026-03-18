@@ -28,6 +28,7 @@ vars:
 
   ## The vars directly below enable all models related to the type of healthcare data being used
   clinical_enabled: true
+  clinical_notes_enabled: false
   claims_enabled: true
   provider_attribution_enabled: true
   semantic_layer_enabled: true
